@@ -1,0 +1,19 @@
+# Secrets and local credentials
+.secrets/
+.env
+.env.*
+!.env.example
+.dev.vars
+*.pem
+
+# Local filled-in config (keep the example file)
+config/chats.json
+
+# Conversation history written by the routine
+history/
+*.jsonl
+
+# Cloudflare / Node
+.wrangler/
+node_modules/
+dist/

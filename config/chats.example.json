@@ -1,0 +1,19 @@
+{
+  "owner_user_id": "YOUR_TELEGRAM_USER_ID",
+  "bot_username": "YOUR_BOT_USERNAME",
+  "repo_dir": "REPO_DIR",
+  "history_dir": "HISTORY_DIR",
+  "timezone": "UTC",
+  "allowed_chats": [
+    {
+      "id": "YOUR_PRIVATE_CHAT_ID",
+      "name": "private",
+      "type": "private"
+    },
+    {
+      "id": "YOUR_GROUP_CHAT_ID",
+      "name": "optional-group",
+      "type": "supergroup"
+    }
+  ]
+}

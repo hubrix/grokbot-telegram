@@ -1,0 +1,8 @@
+name = "grokbot-telegram"
+main = "src/worker.js"
+compatibility_date = "2026-12-01"
+
+# Optional allowlist: leave this file free of real ids.
+# Set ALLOWED_USER_ID and ALLOWED_CHAT_IDS at deploy time from gitignored
+# files under .secrets/, which scripts/setup.sh uploads as Worker secrets.
+# The filter stays off unless both values are present.
